@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Firebase Auth</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main class="dashboard-page">
+        <div class="dashboard-card">
+            <h1>Welcome to Dashboard</h1>
+            <p>You are successfully logged in!</p>
+
+            <p id="user-email"></p>
+
+            <div class="dashboard-actions">
+                <button class="logout-btn" id="logout-btn">Logout</button>
+
+                <button class="delete-btn" id="delete-account-btn">
+                    Delete Account
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="./dashboard.js"></script>
+</body>
+
+</html>

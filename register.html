@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Firebase Auth</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main class="auth-page">
+        <div class="auth-card">
+            <h2>Create Account</h2>
+            <p class="subtitle">Register to get started.</p>
+
+            <form>
+                <div class="form-group">
+                    <input type="email" placeholder="Enter your email" id="email-inp">
+                </div>
+
+                <div class="form-group">
+                    <input type="password" placeholder="Enter your password" id="password-inp">
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Register" id="register-btn">
+                </div>
+
+                <button type="button" class="google-btn" id="signup-google-btn">
+                    Sign Up with Google
+                </button>
+            </form>
+
+            <p class="auth-link">
+                Already have an account? <a href="./index.html">Login</a>
+            </p>
+        </div>
+    </main>
+
+    <script type="module" src="./register.js"></script>
+</body>
+
+</html>
